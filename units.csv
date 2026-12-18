@@ -2928,7 +2928,7 @@ bf_110g_4_2;Bf 110 G-4
 shop/group/bf_110g_group;Bf 110 G
 blenheim_mkiv_shop;Blenheim Mk IV
 blenheim_mkiv_0;Blenheim Mk IV
-blenheim_mkiv_1;Blenheim MK IV
+blenheim_mkiv_1;Blenheim Mk IV
 blenheim_mkiv_2;Blenheim Mk IV
 c-47_shop;C-47
 c-47_0;C-47
@@ -3683,7 +3683,7 @@ pby-5a_1;PBY-5A
 pby-5a_2;PBY-5A
 pbm_1_shop;PBM-1
 pbm_1_0;PBM-1 Mariner
-pbm_1_1;PBM-1 
+pbm_1_1;PBM-1
 pbm_1_2;PBM-1
 pbm_3_shop;PBM-3
 pbm_3_0;PBM-3 Mariner
@@ -4056,7 +4056,7 @@ ju-87g_1_0;Ju 87 G-1
 ju-87g_1_1;Ju 87 G-1
 ju-87g_1_2;Ju 87 G-1
 pe-2-1_shop;Pe-2-1
-pe-2-1_0;Pe-2-1 Peshka 
+pe-2-1_0;Pe-2-1 Peshka
 pe-2-1_1;Pe-2-1
 pe-2-1_2;Pe-2-1
 mig-15_shop;MiG-15bis
@@ -4323,7 +4323,7 @@ sm_79_1937_shop;S.M.79 Serie 4
 sm_79_1937_0;S.M.79 Sparviero Serie 4 (1937)
 sm_79_1937_1;S.M.79 Serie 4
 sm_79_1937_2;S.M.79 Serie 4
-sm_79_1939_shop;S.M.79 serie 8
+sm_79_1939_shop;S.M.79 Serie 8
 sm_79_1939_0;S.M.79 Sparviero Serie 8 (1939)
 sm_79_1939_1;S.M.79 Serie 8
 sm_79_1939_2;S.M.79 Serie 8
@@ -4392,10 +4392,10 @@ pe-2-359_shop;Pe-2-359
 pe-2-359_0;Pe-2-359 Peshka
 pe-2-359_1;Pe-2-359
 pe-2-359_2;Pe-2-359
-pe-2-359_china_shop;Pe-2-359
-pe-2-359_china_0;Pe-2-359 Peshka
-pe-2-359_china_1;Pe-2-359
-pe-2-359_china_2;Pe-2-359
+pe-2-359_china_shop;␗Pe-2-359
+pe-2-359_china_0;␗Pe-2-359 Peshka
+pe-2-359_china_1;␗Pe-2-359
+pe-2-359_china_2;␗Pe-2-359
 shop/group/pe-2_group;Pe-2
 he51a1_shop;He 51 A-1
 he51a1_0;He 51 A-1
@@ -4744,7 +4744,7 @@ a_4e_late_iaf_0;A-4E Ayit Late
 a_4e_late_iaf_1;A-4E [L]
 a_4e_late_iaf_2;A-4E [L]
 a_4e_early_iaf_shop;A-4E [E]
-a_4e_early_iaf_0;A-4E Ayit Early (M) 
+a_4e_early_iaf_0;A-4E Ayit Early (M)
 a_4e_early_iaf_1;A-4E [E]
 a_4e_early_iaf_2;A-4E [E]
 a_7d_shop;A-7D
@@ -4837,12 +4837,12 @@ h-75a-1_finland_1;Hawk H-75A-1
 h-75a-1_finland_2;Hawk H-75A-1
 h-75a-1_france39_shop;Curtiss H75-C1-39
 h-75a-1_france39_0;Curtiss H75-C1-39
-h-75a-1_france39_1;H75-C1
-h-75a-1_france39_2;H75-C1
+h-75a-1_france39_1;H75-C1-39
+h-75a-1_france39_2;H75-C1-39
 h-75a-1_france40_shop;Curtiss H75-C1-40
 h-75a-1_france40_0;Curtiss H75-C1-40
-h-75a-1_france40_1;H75-C1
-h-75a-1_france40_2;H75-C1
+h-75a-1_france40_1;H75-C1-40
+h-75a-1_france40_2;H75-C1-40
 h-75a-2_finland_shop;▄H-75A-2
 h-75a-2_finland_0;▄H-75A-2
 h-75a-2_finland_1;▄H-75A-2
@@ -4881,8 +4881,8 @@ h-75a-4_raf_1;Mohawk Mk IV
 h-75a-4_raf_2;Mohawk Mk IV
 h-75a-5_shop;Hawk H-75A-5
 h-75a-5_0;Hawk H-75A-5
-h-75a-5_1;H-75A
-h-75a-5_2;H-75
+h-75a-5_1;H-75A-5
+h-75a-5_2;H-75A-5
 h-75a-6_shop;Hawk H-75A-6
 h-75a-6_0;Hawk H-75A-6
 h-75a-6_1;H-75A-6
@@ -5470,7 +5470,7 @@ b-57b_shop;B-57B
 b-57b_0;B-57B Canberra
 b-57b_1;B-57B
 b-57b_2;B-57B
-shop/group/bf-109g_group;Bf 109 G
+shop/group/bf-109g_group;Bf 109G
 fw_200c_1_shop;Fw 200 C-1
 fw_200c_1_0;Fw 200 C-1
 fw_200c_1_1;Fw 200 C-1
@@ -5946,7 +5946,7 @@ ia_58a_pucara_2;IA.58A
 sunderland_mk3a_shop;Sunderland Mk IIIa
 sunderland_mk3a_0;Sunderland Mk IIIa
 sunderland_mk3a_1;Sunderland Mk IIIa
-sunderland_mk3a_2;Sunderland  Mk IIIa
+sunderland_mk3a_2;Sunderland Mk IIIa
 yak-30d_shop;Yak-30D
 yak-30d_0;Yak-30D
 yak-30d_1;Yak-30D
@@ -8429,10 +8429,10 @@ cn_t_34_85_d_5t_shop;␗T-34-85 (S-53)
 cn_t_34_85_d_5t_0;␗T-34-85 (S-53)
 cn_t_34_85_d_5t_1;␗T-34-85 (S-53)
 cn_t_34_85_d_5t_2;␗T-34-85 (S-53)
-cn_type_58_shop;Т-34-85 Gai
-cn_type_58_0;Т-34-85 Gai
-cn_type_58_1;Т-34-85 Gai
-cn_type_58_2;Т-34-85 Gai
+cn_type_58_shop;T-34-85 Gai
+cn_type_58_0;T-34-85 Gai
+cn_type_58_1;T-34-85 Gai
+cn_type_58_2;T-34-85 Gai
 cn_pt_76_shop;␗PT-76
 cn_pt_76_0;␗PT-76
 cn_pt_76_1;␗PT-76
@@ -9592,7 +9592,7 @@ jp_abtei_pr4_2;Soukou-Tei №4
 jp_sehatei_mod1_shop;Ha-Go (mod. 1)
 jp_sehatei_mod1_0;Ha-Go (mod. 1)
 jp_sehatei_mod1_1;Ha-Go (mod. 1)
-jp_sehatei_mod1_2;Ha-Go (mod. 1
+jp_sehatei_mod1_2;Ha-Go (mod. 1)
 jp_type5_escortboat_shop;Type 5
 jp_type5_escortboat_0;Type 5
 jp_type5_escortboat_1;Type 5
@@ -11182,7 +11182,7 @@ bf-109g-6_erla_finland_0;▄Bf 109 G-6 Erla Haube
 bf-109g-6_erla_finland_1;▄Bf 109 G-6 Erla
 bf-109g-6_erla_finland_2;▄Bf 109 G-6 Erla
 vampire_fb52_finland_shop;▄Vampire FB 52A
-vampire_fb52_finland_0;▄Vampire FB 52A 
+vampire_fb52_finland_0;▄Vampire FB 52A
 vampire_fb52_finland_1;▄Vampire FB 52A [FIN]
 vampire_fb52_finland_2;▄Vampire FB 52A [FIN]
 ju-88a-4_finland_shop;▄Ju 88 A-4
@@ -12071,7 +12071,7 @@ shop/group/ussr_t_34_40_41_group;T-34 (40/41)
 shop/group/ussr_t_34_42_group;T-34 (42/E)
 shop/group/ussr_t_54_group;T-54 (47/49/51)
 shop/group/ussr_t_55_group;T-55/62
-shop/group/ussr_t_62_group;T-55AMD/62М-1
+shop/group/ussr_t_62_group;T-55AMD/62M-1
 shop/group/ussr_t_72b_group;T-72B/72B(89)
 shop/group/ussr_kv_1_2_group;KV-1/2(39)
 shop/group/ussr_kv_1_85_group;KV-1/85
@@ -13532,8 +13532,8 @@ iar_93b_1;IAR-93B
 iar_93b_2;IAR-93B
 a_7e_thailand_shop;▄A-7E
 a_7e_thailand_0;▄A-7E Corsair II
-a_7e_thailand_1;▄A-7E
-a_7e_thailand_2;▄A-7E
+a_7e_thailand_1;▄A-7E [THA]
+a_7e_thailand_2;▄A-7E [THA]
 ah_64d_netherlands_shop;◘AH-64D
 ah_64d_netherlands_0;◘AH-64D
 ah_64d_netherlands_1;◘AH-64D
@@ -15669,10 +15669,6 @@ b_26b_indonesia_kalong_shop;◥B-26B
 b_26b_indonesia_kalong_0;◥B-26B Invader
 b_26b_indonesia_kalong_1;◥B-26B
 b_26b_indonesia_kalong_2;◥B-26B
-b_26b_indonesia_kalong_shop;◥B-26B
-b_26b_indonesia_kalong_0;◥B-26B Invader
-b_26b_indonesia_kalong_1;◥B-26B
-b_26b_indonesia_kalong_2;◥B-26B
 su_17m4_killstreak_shop;☢Su-17M4
 su_17m4_killstreak_0;☢Su-17M4
 su_17m4_killstreak_1;☢Su-17M4
@@ -15695,8 +15691,8 @@ a_7h_greece_1;A-7H
 a_7h_greece_2;A-7H
 a_7e_greece_shop;▄A-7E
 a_7e_greece_0;▄A-7E Corsair II
-a_7e_greece_1;▄A-7E
-a_7e_greece_2;▄A-7E
+a_7e_greece_1;▄A-7E [GRC]
+a_7e_greece_2;▄A-7E [GRC]
 f_86em_greece_shop;▄F-86E(M)
 f_86em_greece_0;▄F-86E(M)
 f_86em_greece_1;▄F-86E(M)
